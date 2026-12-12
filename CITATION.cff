@@ -1,0 +1,35 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《開成学校及医学校合併ノ件》（東京大學文書館 S0001/Mo019/0223）轉錄 / Merger of Kaisei School and Medical School: Transcription from The University of Tokyo Archives",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "This 1877 archival document concerns the institutional amalgamation of Kaisei School and Medical School at the formation of the University of Tokyo. It supports research on the establishment of universities and the administrative history of medical education. The dataset includes transcription aligned to 2 official image canvases, diplomatic and reading TXT, JSON, TEI XML, and anchored annotations. Uncertain readings are retained. No expert validation is claimed. Cursive passages retain unresolved readings and unknown-length gaps.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫學教育",
+    "Medical Education",
+    "大學史",
+    "History of Universities",
+    "教育行政",
+    "Educational Administration",
+    "明治時代",
+    "Meiji Era",
+    "日本",
+    "Japan",
+    "史料轉錄",
+    "Text Transcription"
+  ],
+  "doi": "10.5281/zenodo.25113080",
+  "url": "https://doi.org/10.5281/zenodo.25113080"
+}

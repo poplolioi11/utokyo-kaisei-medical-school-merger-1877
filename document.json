@@ -1,0 +1,1012 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "《開成学校及医学校合併ノ件》（東京大學文書館 S0001/Mo019/0223）轉錄 / Merger of Kaisei School and Medical School: Transcription from The University of Tokyo Archives",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "開成学校及医学校合併ノ件",
+    "catalogue": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/9f77424d-40e6-44d9-8d07-78983ebb0280",
+    "manifest": "https://uta.u-tokyo.ac.jp/uta/iiif/2/d662f852d884593a236ec805bf05ad0e/manifest",
+    "manifest_sha256": "25397366f284e67c4a884d6cd23e922e1f8fadda0fb0ce51e1ddef1606c153b2",
+    "institution": "The University of Tokyo Archives",
+    "shelfmark": "S0001/Mo019/0223",
+    "language": "ja"
+  },
+  "pages": [
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/d662f852d884593a236ec805bf05ad0e/canvas/p1",
+      "label": "1",
+      "image_sha256": "aae97a575235358d241628d7afd7af7db7f02cc29c1fecd2633dc6d7c10e4dbf",
+      "state": "reviewed",
+      "note": "右葉淡墨為背面透印，無獨立本面正文。左葉首段為合併項，保留難讀草書缺口及夾寫。",
+      "columns": [
+        {
+          "id": "p0001-L01",
+          "layer": "main",
+          "text": "東京開成學校",
+          "in_reading": true,
+          "bbox": [
+            574,
+            465,
+            631,
+            774
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-L02",
+          "layer": "main",
+          "text": "□校及東京醫學校ヲ併合シ",
+          "in_reading": true,
+          "bbox": [
+            548,
+            238,
+            603,
+            826
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 12,
+              "reading": "□校及東京醫學校ヲ併合シ",
+              "candidates": [
+                "校及東京醫學校ヲ併合シ",
+                "一右校及東京醫學校ヲ合併シ"
+              ],
+              "reason": "行首不辨，一／右為候選；末段併合／合併字序仍有歧見。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "行首不辨，一／右為候選；末段併合／合併字序仍有歧見。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-L03",
+          "layer": "main",
+          "text": "自今東京大學ト改稱□校ハ",
+          "in_reading": true,
+          "bbox": [
+            510,
+            238,
+            564,
+            833
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 12,
+              "reading": "自今東京大學ト改稱□校ハ",
+              "candidates": [
+                "自今東京大學ト改稱シ校ハ",
+                "自今東京大學ト改稱右校ハ"
+              ],
+              "reason": "末段シ／右未能裁定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 9,
+              "extent": "unknown",
+              "reason": "末段シ／右未能裁定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-L04",
+          "layer": "main",
+          "text": "□文學部ト稱シ同醫",
+          "in_reading": true,
+          "bbox": [
+            471,
+            240,
+            531,
+            834
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 9,
+              "reading": "□文學部ト稱シ同醫",
+              "candidates": [
+                "文學部ト稱シ同醫",
+                "法學理學、文學部ト稱シ同醫"
+              ],
+              "reason": "前段法、理等連寫，實際字數與寫法未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "前段法、理等連寫，實際字數與寫法未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-L05",
+          "layer": "main",
+          "text": "學部ト稱シ□",
+          "in_reading": true,
+          "bbox": [
+            418,
+            234,
+            470,
+            835
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 6,
+              "reading": "學部ト稱シ□",
+              "candidates": [
+                "學部ト稱ス",
+                "學部ト稱シ□"
+              ],
+              "reason": "末段字數未知，保留缺口。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 5,
+              "extent": "unknown",
+              "reason": "末段字數未知，保留缺口。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-N01",
+          "layer": "paratext",
+          "text": "學校ハ醫",
+          "in_reading": false,
+          "bbox": [
+            466,
+            229,
+            490,
+            307
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reading": "學校ハ醫",
+              "candidates": [
+                "學校ハ醫"
+              ],
+              "reason": "細筆暫讀，插入的確切字界及順序未定。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-N02",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            649,
+            207,
+            669,
+            502
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "□"
+              ],
+              "reason": "內容與字數未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "內容與字數未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-N03",
+          "layer": "paratext",
+          "text": "三六三",
+          "in_reading": false,
+          "bbox": [
+            201,
+            318,
+            221,
+            394
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "三六三",
+              "candidates": [
+                "三六二",
+                "三六三"
+              ],
+              "reason": "末字可能二或三，原有印字不擴寫。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-N04",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            194,
+            600,
+            220,
+            824
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "東□",
+              "candidates": [
+                "東學",
+                "東□"
+              ],
+              "reason": "後段不可由可見筆畫判定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "後段不可由可見筆畫判定。"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/d662f852d884593a236ec805bf05ad0e/canvas/p2",
+      "label": "2",
+      "image_sha256": "7c3c10f9810611200bbb452faffc33078bfcc2de4cc848cd0f0ac44fc98eecb3",
+      "state": "reviewed",
+      "note": "右葉淡墨為背面透印，無獨立本面正文。左葉為東京英語學校相關接續文書，獨立保留在忠實層及定位，不併入合併案閱讀正文。",
+      "columns": [
+        {
+          "id": "p0002-L01",
+          "layer": "adjacent-document",
+          "text": "東京英語學校東京大學豫",
+          "in_reading": false,
+          "bbox": [
+            581,
+            237,
+            632,
+            832
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-L02",
+          "layer": "adjacent-document",
+          "text": "備門ト改稱當分本部ノ所轄",
+          "in_reading": false,
+          "bbox": [
+            546,
+            237,
+            601,
+            832
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 12,
+              "reading": "備門ト改稱當分本部ノ所轄",
+              "candidates": [
+                "備門ト改稱尚當本部ノ所轄",
+                "備門ト改稱當分本部ニ所轄"
+              ],
+              "reason": "當分／尚當及ノ／ニ仍存疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-L03",
+          "layer": "adjacent-document",
+          "text": "□ニ付テハ該備門ノ權限",
+          "in_reading": false,
+          "bbox": [
+            510,
+            241,
+            560,
+            831
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 11,
+              "reading": "□ニ付テハ該備門ノ權限",
+              "candidates": [
+                "ニ付セラレ該備門ノ權限",
+                "ニ付セラレ候ニ付テハ該備門權限"
+              ],
+              "reason": "起首與中段片假名連筆和ノ尚存疑；不依通常公文補字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "起首與中段片假名連筆和ノ尚存疑；不依通常公文補字。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L04",
+          "layer": "adjacent-document",
+          "text": "□調立申□",
+          "in_reading": false,
+          "bbox": [
+            477,
+            238,
+            528,
+            833
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "□調立申□",
+              "candidates": [
+                "御申",
+                "ニ至□調立申□"
+              ],
+              "reason": "兩端及調立申讀法均待更佳圖證。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "兩端及調立申讀法均待更佳圖證。"
+            },
+            {
+              "offset": 4,
+              "extent": "unknown",
+              "reason": "兩端及調立申讀法均待更佳圖證。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L05",
+          "layer": "adjacent-document",
+          "text": "□先ツ□權リニ去ル□",
+          "in_reading": false,
+          "bbox": [
+            449,
+            239,
+            498,
+            833
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reading": "□先ツ□權リニ去ル□",
+              "candidates": [
+                "先權",
+                "□先ツ□權リニ去ル八"
+              ],
+              "reason": "複合草書仍未能逐字；所保留片段亦屬候選。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "複合草書仍未能逐字；所保留片段亦屬候選。"
+            },
+            {
+              "offset": 3,
+              "extent": "unknown",
+              "reason": "複合草書仍未能逐字；所保留片段亦屬候選。"
+            },
+            {
+              "offset": 9,
+              "extent": "unknown",
+              "reason": "複合草書仍未能逐字；所保留片段亦屬候選。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L06",
+          "layer": "adjacent-document",
+          "text": "年中英語學校□",
+          "in_reading": false,
+          "bbox": [
+            415,
+            242,
+            470,
+            831
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "年中英語學校□",
+              "candidates": [
+                "年中學校",
+                "年中英語學校ヨリ□"
+              ],
+              "reason": "年中與末字群存疑。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 6,
+              "extent": "unknown",
+              "reason": "年中與末字群存疑。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L07",
+          "layer": "adjacent-document",
+          "text": "□規則及權限ヲ以テ□",
+          "in_reading": false,
+          "bbox": [
+            381,
+            238,
+            430,
+            831
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reading": "□規則及權限ヲ以テ□",
+              "candidates": [
+                "規則及權限",
+                "度諸規則及權限ヲ以テ該門"
+              ],
+              "reason": "前後字群及助詞存疑。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "前後字群及助詞存疑。"
+            },
+            {
+              "offset": 9,
+              "extent": "unknown",
+              "reason": "前後字群及助詞存疑。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L08",
+          "layer": "adjacent-document",
+          "text": "主幹□",
+          "in_reading": false,
+          "bbox": [
+            348,
+            236,
+            399,
+            831
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "主幹□",
+              "candidates": [
+                "主幹",
+                "主幹□"
+              ],
+              "reason": "後面字形與數量未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "extent": "unknown",
+              "reason": "後面字形與數量未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L09",
+          "layer": "adjacent-document",
+          "text": "□同□",
+          "in_reading": false,
+          "bbox": [
+            312,
+            237,
+            363,
+            832
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "□同□",
+              "candidates": [
+                "□",
+                "□同□"
+              ],
+              "reason": "同字暫讀；其餘字形未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "同字暫讀；其餘字形未定。"
+            },
+            {
+              "offset": 2,
+              "extent": "unknown",
+              "reason": "同字暫讀；其餘字形未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L10",
+          "layer": "adjacent-document",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            280,
+            236,
+            330,
+            591
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "□"
+              ],
+              "reason": "字數與文字待辨。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "字數與文字待辨。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L11",
+          "layer": "adjacent-document",
+          "text": "□東京大學三學部□",
+          "in_reading": false,
+          "bbox": [
+            243,
+            241,
+            287,
+            831
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 9,
+              "reading": "□東京大學三學部□",
+              "candidates": [
+                "東京大學三學部",
+                "□東京大學三學部□"
+              ],
+              "reason": "三字及兩端字群仍存疑。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "三字及兩端字群仍存疑。"
+            },
+            {
+              "offset": 8,
+              "extent": "unknown",
+              "reason": "三字及兩端字群仍存疑。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-L12",
+          "layer": "adjacent-document",
+          "text": "文部大輔田中不二麿殿",
+          "in_reading": false,
+          "bbox": [
+            210,
+            249,
+            267,
+            674
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reading": "文部大輔田中不二麿殿",
+              "candidates": [
+                "文部大輔田中不二麿殿"
+              ],
+              "reason": "人名不二麿為原圖暫讀，非依名錄改寫。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-N01",
+          "layer": "paratext",
+          "text": "備門□",
+          "in_reading": false,
+          "bbox": [
+            631,
+            246,
+            654,
+            448
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "備門□",
+              "candidates": [
+                "□",
+                "備門□"
+              ],
+              "reason": "首二字暫讀，後段未定。A原混作一區。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "extent": "unknown",
+              "reason": "首二字暫讀，後段未定。A原混作一區。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-N02",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            632,
+            716,
+            653,
+            820
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "□"
+              ],
+              "reason": "字數未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "字數未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-N03",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            485,
+            374,
+            508,
+            435
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "差向"
+              ],
+              "reason": "兩字形尚未確定；不將候選差向當定讀。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "兩字形尚未確定；不將候選差向當定讀。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-T01",
+          "layer": "paratext",
+          "text": "○從前文部卿ニ",
+          "in_reading": false,
+          "bbox": [
+            363,
+            79,
+            391,
+            208
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "○從前文部卿ニ",
+              "candidates": [
+                "○從前文部卿ニ"
+              ],
+              "reason": "從字異體形暫讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-T02",
+          "layer": "paratext",
+          "text": "申稟スヘキ條",
+          "in_reading": false,
+          "bbox": [
+            341,
+            116,
+            365,
+            205
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 6,
+              "reading": "申稟スヘキ條",
+              "candidates": [
+                "申稟スヘキ條"
+              ],
+              "reason": "稟字草體存疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-T03",
+          "layer": "paratext",
+          "text": "□ハ本部總",
+          "in_reading": false,
+          "bbox": [
+            313,
+            114,
+            340,
+            205
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "□ハ本部總",
+              "candidates": [
+                "件ハ本部總",
+                "款ハ本部總"
+              ],
+              "reason": "件／款兩候選均不能確認。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "件／款兩候選均不能確認。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-T04",
+          "layer": "paratext",
+          "text": "理ノ許可ヲ",
+          "in_reading": false,
+          "bbox": [
+            285,
+            111,
+            312,
+            205
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-T05",
+          "layer": "paratext",
+          "text": "經施行□",
+          "in_reading": false,
+          "bbox": [
+            259,
+            103,
+            285,
+            200
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reading": "經施行□",
+              "candidates": [
+                "經施行",
+                "經施行□"
+              ],
+              "reason": "末段無法確認。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 3,
+              "extent": "unknown",
+              "reason": "末段無法確認。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-T06",
+          "layer": "paratext",
+          "text": "□セシメ",
+          "in_reading": false,
+          "bbox": [
+            233,
+            104,
+            259,
+            200
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reading": "□セシメ",
+              "candidates": [
+                "セシメ",
+                "□セシメ"
+              ],
+              "reason": "首段文字與字數未定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "首段文字與字數未定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-N04",
+          "layer": "paratext",
+          "text": "三六四",
+          "in_reading": false,
+          "bbox": [
+            198,
+            345,
+            220,
+            411
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-N05",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            650,
+            220,
+            674,
+            465
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "□"
+              ],
+              "reason": "未辨字數。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "未辨字數。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-N06",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            191,
+            600,
+            221,
+            825
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "東□",
+              "candidates": [
+                "東學",
+                "東□"
+              ],
+              "reason": "後段疊入紙邊。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "後段疊入紙邊。"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25113080",
+  "concept_doi": "10.5281/zenodo.25113079"
+}
